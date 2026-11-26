@@ -1,0 +1,8 @@
+chromadb==1.5.9
+joblib==1.6.0
+langchain-core==1.8.4
+numpy==2.4.6
+pandas==3.1.1
+pydantic==2.14.4
+requests>=2.31.0
+scikit-learn==1.9.1
